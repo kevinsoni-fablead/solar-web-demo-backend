@@ -5591,7 +5591,7 @@ Holistic & Clinical Excellence</textarea>
         const LAYOUTS_SPEC = {
             'topbarLayout':              { name: 'Top bar',            min: 0, max: 4, hint: 'layout0 (hidden) to layout4' },
             'navbarLayout':              { name: 'Navbar',             min: 1, max: 5, hint: 'layout1 to layout5' },
-            'homePageLayout':            { name: 'Home',               min: 1, max: 10, hint: 'layout1 to layout10' },
+            'homePageLayout':            { name: 'Home',               min: 1, max: 11, hint: 'layout1 to layout11' },
             'aboutPageLayout':           { name: 'About',              min: 1, max: 5, hint: 'layout1 to layout5 (Classic Story, Modern Timeline, Bento Grid, Split Editorial, Minimal)' },
             'servicesPageLayout':        { name: 'Services catalog',   min: 1, max: 8, hint: 'layout1 to layout8' },
             'serviceDetailPageLayout':   { name: 'Service detail',     min: 1, max: 4, hint: 'layout1 to layout4' },

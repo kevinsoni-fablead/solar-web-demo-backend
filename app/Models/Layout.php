@@ -37,7 +37,7 @@ class Layout extends Model
         'homePageLayout' => [
             'name' => 'Home',
             'min' => 1,
-            'max' => 10,
+            'max' => 11,
         ],
         'aboutPageLayout' => [
             'name' => 'About',
