@@ -62,7 +62,6 @@ jobs:
             **/system/**
             **/node_modules/**
             **/storage/**
-            **/public/**
             **/public/upload/**
             **/public/uploads/**
             **/public/storage/**
