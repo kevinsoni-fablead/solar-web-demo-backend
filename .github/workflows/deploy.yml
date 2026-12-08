@@ -45,15 +45,16 @@ jobs:
       - name: Deploy to cPanel via FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
-          server: 72.60.216.54
-          username: u573967329.solarwebdemo
-          password: 8PZjjuzLu+
-          server-dir: /
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          server-dir: ${{ secrets.FTP_SERVER_DIR }}
           local-dir: ./build_output/
           protocol: ftp
           port: 21
           timeout: 600000
           exclude: |
+            **/.github/**
             **/.git*
             **/.env
             **/vendor/**
