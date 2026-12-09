@@ -48,7 +48,7 @@ jobs:
           server: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
-          server-dir: ${{ secrets.FTP_SERVER_DIR }}
+          server-dir: /services
           local-dir: ./build_output/
           protocol: ftp
           port: 21
@@ -72,4 +72,3 @@ jobs:
             **/app/Config/Paths.php
             **/app/Config/Encryption.php
             **/app/Config/Logger.php
-
